@@ -1,0 +1,4 @@
+Method,Mean_Error_cm
+Joint-space transfer,21.73901653392871
+Task-space + IK,0.06455505046768052
+Behaviour cloning + IK,0.7295985443540989
